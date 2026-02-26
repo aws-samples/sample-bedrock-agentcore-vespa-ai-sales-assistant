@@ -1,0 +1,31 @@
+# Vespa app (user-generated via 'vespa clone')
+ecommercebot/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+!.env.example
+
+# Docker
+.orchestrator-image
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# PCSR review artifacts (security scan reports, threat model)
+pcsr-review/
